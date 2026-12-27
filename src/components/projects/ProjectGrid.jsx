@@ -60,7 +60,7 @@ const LIMIT = 3; // عدد المشاريع الظاهرة بالأول
   };
 
   return (
-    <section id="projects" dir={isArabic ? "rtl" : "ltr"} className="bg-[var(--bg-secondary)] py-20 text-[var(--text-primary)] sm:py-28">
+    <section id="projects" dir={isArabic ? "rtl" : "ltr"} className="bg-[var(--bg-primary)] py-20 text-[var(--text-primary)] sm:py-28">
       <div className="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-12">
         <div className="mx-auto mb-12 max-w-2xl text-center">
           <h2 className="mt-4 font-display text-4xl text-[var(--heading-primary)] sm:text-6xl">{t.title}</h2>
