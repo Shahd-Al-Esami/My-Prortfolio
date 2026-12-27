@@ -1,0 +1,291 @@
+
+@import "./styles/fonts.css";
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ========================================
+   THEME COLORS
+======================================== */
+
+@theme {
+  /* --color-burgundy-950: #542334;
+  --color-burgundy-800: #783F55;
+  --color-mauve-500: #B58A9D;
+  --color-mauve-200: #E7D9DF;
+  --color-beige: #F9EFE2;
+  --color-charcoal: #292329; */
+ --color-burgundy-800: #783F55;
+  --color-mauve-500: #B58A9D;
+  
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Manrope", sans-serif;
+  --font-arabic: "Alexandria", sans-serif;
+}
+
+/* ========================================
+   LIGHT MODE
+======================================== */
+:root {
+  --bg-primary: #F9EFE2;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #FFFFFF;
+ --bg-secondary: #F4E9E8;
+  --text-primary: #292329;
+  --text-secondary: #6F6268;
+  --text-muted: #93828A;
+  --text-white: #ffff;
+
+  --heading-primary: #542334;
+  --heading-secondary: #783F55;
+
+  --accent-primary: #783F55;
+  --accent-secondary: #B58A9D;
+  --accent-soft: #E7D9DF;
+  --glow-primary: #B58A9D;
+
+  --border-primary: #E7D9DF;
+  --border-secondary: #F0E7E9;
+    --bg-footer: #542334;
+  --text-footer: #F9EFE2;
+  --footer-muted: #E7D9DF;
+  --footer-accent: #D5A9BC;
+  --footer-border: rgba(249, 239, 226, 0.16);
+}
+
+html.dark {
+  --bg-primary: #211016;
+  --bg-card: #2D1721;
+  --bg-elevated: #3A202D;
+  --bg-secondary: #2D1721;
+  --text-primary: #F9EFE2;
+  --text-secondary: #D3C0C8;
+  --text-muted: #B58A9D;
+
+  --heading-primary: #F9EFE2;
+  --heading-secondary: #E7D9DF;
+
+  --accent-primary: #D5A9BC;
+  --accent-secondary: #B58A9D;
+  --accent-soft: #593746;
+  --glow-primary: #783F55;
+
+  --border-primary: #593746;
+  --border-secondary: #49303B;
+    --bg-footer: #1C1117;
+  --text-footer: #F9EFE2;
+  --footer-muted: #C6AEB9;
+  --footer-accent: #D5A9BC;
+  --footer-border: rgba(249, 239, 226, 0.12);
+}
+
+
+
+/* :root {
+  color-scheme: light;
+
+  --bg-primary: #F9EFE2;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #F2E6DC;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #FFFDFC;
+
+  --text-primary: #292329;
+  --text-secondary: #594750;
+  --text-muted: #8A747F;
+  --text-inverse: #FFFFFF;
+
+  --accent-primary: #783F55;
+  --accent-secondary: #B58A9D;
+  --accent-soft: #E7D9DF;
+
+  --border-primary: #E7D9DF;
+  --border-secondary: #D8C4CC;
+
+  --shadow-color: 84, 35, 52;
+
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background: var(--bg-primary);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  scroll-behavior: smooth;
+} */
+
+/* ========================================
+   DARK MODE
+======================================== */
+
+ /* html.dark {
+  color-scheme: dark;
+
+  --bg-primary: #211016;
+  --bg-secondary: #2D1721;
+  --bg-tertiary: #3A202D;
+  --bg-card: #35202A;
+  --bg-elevated: #452837;
+  --text-primary: #F9EFE2;
+  --text-secondary: #E7D9DF;
+  --text-muted: #B58A9D;
+  --text-inverse: #211016;
+
+  --accent-primary: #B58A9D;
+  --accent-secondary: #D5A9BC;
+  --accent-soft: #542334;
+
+  --border-primary: #593746;
+  --border-secondary: #704657;
+
+  --shadow-color: 15, 5, 10;
+}  */
+
+/* ========================================
+   GLOBAL STYLES
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+}
+
+button {
+  font: inherit;
+}
+
+a {
+  /* color: inherit; */
+  text-decoration: none;
+}
+
+::selection {
+  color: white;
+  background: #783F55;
+}
+
+/* ========================================
+   THEME TRANSITIONS
+======================================== */
+
+html,
+body,
+header,
+footer,
+main,
+section,
+nav,
+div,
+button,
+a,
+input,
+textarea,
+select,
+article {
+  transition:
+    background-color 350ms ease,
+    color 350ms ease,
+    border-color 350ms ease,
+    box-shadow 350ms ease;
+}
+
+/* ========================================
+   SCROLLING
+======================================== */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+/* ========================================
+   INTERACTIVE ELEMENTS
+======================================== */
+
+button,
+a {
+  transition:
+    color 300ms ease,
+    background-color 300ms ease,
+    border-color 300ms ease,
+    transform 300ms ease,
+    opacity 300ms ease,
+    box-shadow 300ms ease;
+}
+
+img {
+  transition:
+    opacity 400ms ease,
+    transform 500ms ease;
+  height: auto;
+}
+
+/* ========================================
+   FOCUS
+======================================== */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   TYPOGRAPHY
+======================================== */
+
+html[lang="ar"] body {
+  font-family: var(--font-arabic);
+}
+
+html[lang="en"] body {
+  font-family: var(--font-body);
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ========================================
+   CUSTOM CURSOR
+======================================== */
+
+@media (pointer: fine) {
+  body,
+  body a,
+  body button,
+  body input,
+  body textarea,
+  body select {
+    cursor: none !important;
+  }
+}
+
+
