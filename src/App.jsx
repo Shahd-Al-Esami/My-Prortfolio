@@ -5,8 +5,6 @@ import { useEffect } from "react";
 import { useSelector } from "react-redux";
 import CustomCursor from "./components/animations/CustomCursor";
 import Home from "./pages/Home";
-import CVPage from "./pages/CVPage";
-import ProjectDetails from "./pages/ProjectDetails";
 import NotFound from "./pages/NotFound";
 import PageLoader from "./components/animations/PageLoader";
 
